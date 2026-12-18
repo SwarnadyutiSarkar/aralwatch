@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-17T21:59:34+00:00",
+ "generated": "2026-12-18T05:15:29+00:00",
  "method": "rules",
  "model": null,
- "text": "As of 2026-12-10, 43 of 204 monitored locations (21%) show moderate or worse short-term drought (SPI-3 at or below -1); 25 are also dry over 12 months. Driest countries right now: Solomon Islands (SPI-3 -3.00), South Sudan (SPI-3 -3.00), Central African Republic (SPI-3 -2.80). South America has the highest share of countries in drought (6 of 12). Fastest deterioration versus last month: Uruguay (-2.83 SPI), Solomon Islands (-2.73 SPI), Laos (-2.19 SPI). In Central Asia, 1 of 29 agricultural focus areas are under drought stress, led by Kostanay.",
+ "text": "As of 2026-12-11, 43 of 204 monitored locations (21%) show moderate or worse short-term drought (SPI-3 at or below -1); 25 are also dry over 12 months. Driest countries right now: Solomon Islands (SPI-3 -3.00), South Sudan (SPI-3 -3.00), Central African Republic (SPI-3 -2.80). South America has the highest share of countries in drought (6 of 12). Fastest deterioration versus last month: Uruguay (-2.83 SPI), Solomon Islands (-2.73 SPI), Laos (-2.19 SPI). In Central Asia, 1 of 29 agricultural focus areas are under drought stress, led by Kostanay.",
  "facts": {
-  "data_through": "2026-12-10",
+  "data_through": "2026-12-11",
   "n_locations": 204,
   "n_drought": 43,
   "persistent_drought": 25,
@@ -40,14 +40,14 @@
     "country": "Solomon Islands",
     "spi3": -3.0,
     "spi12": -0.47,
-    "rain30_pct": -59.1
+    "rain30_pct": -56.6
    },
    {
     "name": "South Sudan",
     "country": "South Sudan",
     "spi3": -3.0,
     "spi12": -3.0,
-    "rain30_pct": -78.2
+    "rain30_pct": -76.5
    },
    {
     "name": "Central African Republic",
@@ -61,14 +61,14 @@
     "country": "Grenada",
     "spi3": -2.77,
     "spi12": -0.46,
-    "rain30_pct": -65.6
+    "rain30_pct": -71.7
    },
    {
     "name": "Uganda",
     "country": "Uganda",
     "spi3": -2.73,
     "spi12": -3.0,
-    "rain30_pct": -26.3
+    "rain30_pct": -36.4
    }
   ],
   "wettest": [
@@ -77,21 +77,21 @@
     "country": "Peru",
     "spi3": 2.96,
     "spi12": 1.82,
-    "rain30_pct": 64.2
+    "rain30_pct": 61.0
    },
    {
     "name": "Seychelles",
     "country": "Seychelles",
     "spi3": 2.61,
     "spi12": 1.61,
-    "rain30_pct": 110.9
+    "rain30_pct": 111.6
    },
    {
     "name": "Armenia",
     "country": "Armenia",
     "spi3": 2.38,
     "spi12": 2.36,
-    "rain30_pct": 164.9
+    "rain30_pct": 183.2
    }
   ],
   "worsening": [
@@ -100,7 +100,7 @@
     "country": "Uruguay",
     "spi3": -1.36,
     "spi12": 0.28,
-    "rain30_pct": -12.0,
+    "rain30_pct": -8.9,
     "change_vs_last_month": -2.83
    },
    {
@@ -108,7 +108,7 @@
     "country": "Solomon Islands",
     "spi3": -3.0,
     "spi12": -0.47,
-    "rain30_pct": -59.1,
+    "rain30_pct": -56.6,
     "change_vs_last_month": -2.73
    },
    {
@@ -116,7 +116,7 @@
     "country": "Laos",
     "spi3": -0.51,
     "spi12": 0.92,
-    "rain30_pct": -69.4,
+    "rain30_pct": -66.0,
     "change_vs_last_month": -2.19
    }
   ],
@@ -129,21 +129,21 @@
      "country": "Kazakhstan",
      "spi3": -1.14,
      "spi12": 0.03,
-     "rain30_pct": 27.3
+     "rain30_pct": 39.5
     },
     {
      "name": "Bishkek",
      "country": "Kyrgyzstan",
      "spi3": -0.81,
      "spi12": -0.56,
-     "rain30_pct": 39.4
+     "rain30_pct": 14.3
     },
     {
      "name": "Mary",
      "country": "Turkmenistan",
      "spi3": -0.77,
      "spi12": 0.22,
-     "rain30_pct": 143.4
+     "rain30_pct": 132.6
     }
    ]
   }
